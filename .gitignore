@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files (e.g., VS Code)
+.vscode/
+
+# Logs and automatically generated reports
+*.log
+*.csv
